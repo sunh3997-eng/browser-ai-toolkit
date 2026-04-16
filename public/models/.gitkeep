@@ -1,0 +1,11 @@
+# Place ONNX model files here
+#
+# For background removal, download one of:
+#   - u2net.onnx     (~176 MB, high quality)  https://github.com/danielgatis/rembg/releases
+#   - u2netp.onnx    (~4 MB,  fast/lighter)   https://github.com/danielgatis/rembg/releases
+#   - isnet-general-use.onnx  (~176 MB)
+#
+# For denoising, download:
+#   - dncnn.onnx  (can be exported from pytorch)
+#
+# Without model files the app runs in demo mode using canvas-based processing.
